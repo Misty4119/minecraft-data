@@ -397,6 +397,14 @@
     ]
   },
   {
+    "name": "entityActionUsesStartFallFlying",
+    "description": "entity_action names the elytra action start_fall_flying",
+    "versions": [
+      "26.4",
+      "latest"
+    ]
+  },
+  {
     "name": "entityActionUsesStringMapper",
     "description": "entity_action packet uses string mappings instead of numeric actionId",
     "versions": [
