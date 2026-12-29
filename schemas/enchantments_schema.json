@@ -2,6 +2,7 @@
   "title": "enchantments",
   "type": "array",
   "uniqueItems": true,
+  "uniqueItemProperties": ["id"],
   "items": {
     "title": "enchantment",
     "type": "object",
@@ -65,6 +66,13 @@
         "items": {
           "type": "string"
         }
+      },
+      "rarity": {
+        "enum": ["common", "uncommon", "rare", "very_rare"]
+      },
+      "supportedItems": {
+        "type": "array",
+        "items": { "type": "string" }
       },
       "category": {
         "description": "The category of enchantable items",

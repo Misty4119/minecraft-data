@@ -16,7 +16,7 @@ describe('Minecraft Java 26.3 data integrity', () => {
     for (const name of ['blocks', 'blockCollisionShapes', 'biomes', 'items', 'entities', 'foods', 'protocol', 'version']) {
       assert.strictEqual(dataPaths[name], 'pc/26.3', `${name} must use native 26.3 data`)
     }
-    assert.strictEqual(versions.at(-1), '26.3')
+    assert.ok(versions.indexOf('26.3') < versions.indexOf('26.4'), '26.3 must remain before the 26.4 releases')
     assert.ok(protocolVersions.some(({ minecraftVersion }) => minecraftVersion === '26.3'))
   })
 

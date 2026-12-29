@@ -6,7 +6,7 @@ This repository contains generated Minecraft registries, protocol descriptions, 
 
 ## Supported versions
 
-There is no formal long-term security-support matrix for this fork. Security triage is performed against the current master branch and the latest published data release first. Older commits and historical Minecraft versions are compatibility targets, not a promise of separate security maintenance. Data updates for Java 26.2 (protocol 776, data version 4903) and Java 26.3 (protocol 777, data version 5023) must preserve their version-specific mappings.
+There is no formal long-term security-support matrix for this fork. Security triage is performed against the current master branch and the latest published data release first. Older commits and historical Minecraft versions are compatibility targets, not a promise of separate security maintenance. Data updates for Java 26.2 (protocol 776, data version 4903), 26.3 (protocol 777, data version 5023), 26.4 (protocol 778, data version 5136), and 26.4.1 (protocol 779, data version 5141) must preserve their version-specific mappings.
 
 ## Reporting a vulnerability
 

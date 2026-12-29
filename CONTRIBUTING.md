@@ -8,7 +8,7 @@ Read the [PrismarineJS contribution guide](https://github.com/PrismarineJS/prism
 - Check `data/dataPaths.json` and the edition's version index. A data family may intentionally reuse an older directory; preserve that mapping unless its data changes.
 - Prefer the existing extractor or generator. Record the upstream source URL/revision, generator revision, extraction date, checksum, and manual corrections in the PR.
 - Edit protocol YAML (`proto.yml` and imported type YAML). Regenerate `protocol.json`; it is build output.
-- Keep Java 26.2 (protocol 776, data version 4903) and Java 26.3 (protocol 777, data version 5023) distinct. This source tree's support can be newer than published language wrappers.
+- Keep Java 26.2 (protocol 776, data version 4903), 26.3 (protocol 777, data version 5023), 26.4 (protocol 778, data version 5136), and 26.4.1 (protocol 779, data version 5141) distinct. This source tree's support can be newer than published language wrappers.
 
 ## Checks
 

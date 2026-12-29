@@ -4,7 +4,7 @@
 
 minecraft-data is a language-independent corpus of Minecraft Java and Bedrock Edition data consumed by protocol libraries, bots, servers, and language-specific wrappers. It is data and generator code, not a runtime package at the repository root.
 
-The Java corpus currently includes versions through 26.3, including 26.2. The Bedrock corpus contains the editions and releases represented by data/bedrock and data/dataPaths.json. The exact supported list is the data itself, not a prose summary.
+The Java corpus currently includes versions through 26.4.1, including separate 26.4 and 26.4.1 protocol records and the 26.2/26.3 datasets. The Bedrock corpus contains the editions and releases represented by data/bedrock and data/dataPaths.json. The exact supported list is the data itself, not a prose summary.
 
 ## Repository map
 
@@ -24,7 +24,7 @@ A directory is not necessarily a complete independent snapshot. When a data fami
 
 ## Version facts
 
-Java 26.2 uses protocol 776 and data version 4903. Java 26.3 uses protocol 777 and data version 5023. Keep these values synchronized with the version records and downstream protocol consumers. A version's protocol may change even when many registries are reused.
+Java 26.2 uses protocol 776 and data version 4903. Java 26.3 uses protocol 777 and data version 5023. Java 26.4 uses protocol 778 and data version 5136. Java 26.4.1 uses protocol 779 and data version 5141. Keep these values synchronized with the version records and downstream protocol consumers. A version's protocol may change even when many registries are reused.
 
 ## Maintenance model
 
@@ -50,4 +50,4 @@ Use the smallest source change that explains the new data. Preserve ordering and
 
 ## Published versus source-tree status
 
-The Java 26.2 and 26.3 data in this tree are newer than the current published release. A fresh npm wrapper install is not a reproducible checkout of this fork. Downstream validation uses sibling repositories and, in Mineflayer, vendor/minecraft-data; record the exact commits and provenance when reproducing a result.
+The Java 26.2 through 26.4.1 data in this tree are newer than the current published release. A fresh npm wrapper install is not a reproducible checkout of this fork. Downstream validation uses sibling repositories and, in Mineflayer, vendor/minecraft-data; record the exact commits and provenance when reproducing a result.
